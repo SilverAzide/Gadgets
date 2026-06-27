@@ -230,8 +230,8 @@ CPU Meter can use either [HWiNFO 7.02 or later](https://www.hwinfo.com) or [Core
 * AQI Meter gadget includes regexp code from [Windows Air Quality](https://www.deviantart.com/xenium-art/art/Windows-Air-Quality-807276898) by [Xenium](https://www.deviantart.com/xenium-art).
 * Calendar gadget is [LuaCalendar 6.0](http://smurfier.github.io/LuaCalendar/) by Smurfier, with [scaling enhancement](https://forum.rainmeter.net/viewtopic.php?f=5&t=38166#p196001) added by [Eclectic-Tech](https://www.deviantart.com/eclectic-tech), with localization and style mods by me.
 * Chronometer and Network Meter gadgets use techniques from the System and Network skins in [JSMeter10](https://github.com/jsmorley/JSMeter10) by JSMorley.
-* [ClipboardPlugin](https://forum.rainmeter.net/viewtopic.php?p=112095#p112095) by [Evgenii Vilkov](https://www.deviantart.com/zzeneg).
 * Clipboard Meter is a collaboration with [Eclectic-Tech](https://www.deviantart.com/eclectic-tech) based on his [Illustro Clipboard+](http://fav.me/daoug6l) skin.
+  * Clipboard Meter uses the [ClipboardPlugin](https://forum.rainmeter.net/viewtopic.php?p=112095#p112095) by [Evgenii Vilkov](https://www.deviantart.com/zzeneg).
 * Update Checker gadget based on [ModernGadgets](https://github.com/raiguard/ModernGadgets/#readme) Update Checker by raiguard.
 * Weather Meter gadget uses the [Weather.com](https://forum.rainmeter.net/viewtopic.php?f=27&t=34734) JSON V3 include templates by JSMorley.
 * Weather Meter gadget includes translations from [VClouds Weather 2](http://fav.me/d2ylush) by VClouds.
