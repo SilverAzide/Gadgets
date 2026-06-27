@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD059 -->
 <!-- markdownlint-disable-next-line MD041 -->
 ![Main](Images/GadgetsMain.png)
 
@@ -70,6 +71,19 @@ In 2015, I discovered Rainmeter, a free and open-source platform that enables cr
 * Scales to any desired size.
 * Includes Analog Clock variant, styled to match the Gadget suite.**\***
 * Includes analog clocks ported from the original Windows Vista/Windows 7 Sidebar gadgets.
+
+### Clipboard Meter
+
+![space](https://github.com/SilverAzide/Gadgets/wiki/Images/Spacer.png) ![Chronometer](https://github.com/SilverAzide/Gadgets/wiki/Images/Clipboard-Meter.png)
+
+* Manages up to 10 items copied to your clipboard.
+* Supports text, images, files, and data.
+* Left-click a clip to move it to the top of the stack and onto your Windows clipboard, then paste it where you want.
+* Middle-click any unselected clip to delete it from the stack.
+* Double-click the clipboard icon to clear all clips and your Windows clipboard.
+* Click the title to toggle the window z-order between "Desktop" and "Stay Topmost". "Stay TopMost" will prevent the gadget from being covered by another window.
+* Configurable tooltips show the text of multi-line clips.
+* Scales to any desired size.
 
 ### Drives Meter
 
@@ -176,6 +190,7 @@ A precision network monitor with all the features of Network Meter, plus:
 * Optional space-saving compact mode; gadget expands to full size on mouseover.
 * Includes additional language translations: Bulgarian, Catalan, Czech, Dutch, English, Finnish, French, German, Hebrew, Hungarian, Italian, Korean, Polish, Portuguese, Romanian, Russian, Serbian (SP), Slovak, Spanish (SP), Swedish, Ukrainian ([info](https://github.com/SilverAzide/Gadgets/wiki/HOW-TO-Change-the-default-language-or-temperature-units-of-the-Weather-Meter#how-to-change-the-default-language-or-temperature-units-of-the-weather-meter), source [here](http://fav.me/d2ylush)).
 * Supports having multiple Weather Meters to allow monitoring more than one location ([info](https://github.com/SilverAzide/Gadgets/wiki/HOW-TO-Configure-the-Weather-Meter-to-show-multiple-locations#how-to-configure-the-weather-meter-to-show-multiple-locations)).
+* Included AQI Meter displays the Air Quality Index from The Weather Channel; enable via Settings.
 * Scales to any desired size.
 
 ### Welcome
@@ -190,9 +205,9 @@ A precision network monitor with all the features of Network Meter, plus:
 
 ### ...get even more Gadgets!\*
 
-* [Clipboard Meter](https://github.com/SilverAzide/Clipboard-Meter/#readme)
 * [Modernizer](https://github.com/SilverAzide/Modernizer/#readme) -- adds theming inspired by raiguard's ModernGadgets suite!
 * [Stopwatch](https://github.com/SilverAzide/Stopwatch/#readme)
+* [Gadgets Additions](https://github.com/Dudebaker/Gadgets-Additions) by [Dudebaker](https://github.com/Dudebaker) -- massive suite of specialty Gadgets!
 
 **\*** Feature not part of original AddGadgets.com gadgets.
 
@@ -204,6 +219,7 @@ A precision network monitor with all the features of Network Meter, plus:
 GPU Meter, HWiNFO Meter, and UPS Meter require [HWiNFO 7.02 or later](https://www.hwinfo.com).<br>
 Top GPU Meter requires Windows 10 Fall Creator's Update (v1709) or later.
 
+<!-- markdownlint-disable-next-line MD036 -->
 **Optional**<br>
 <!-- markdownlint-enable MD033 -->
 CPU Meter can use either [HWiNFO 7.02 or later](https://www.hwinfo.com) or [CoreTemp](https://www.alcpu.com/CoreTemp/) to report temperatures and/or fan speeds.
@@ -211,8 +227,11 @@ CPU Meter can use either [HWiNFO 7.02 or later](https://www.hwinfo.com) or [Core
 ## Attribution
 
 * All CPU Meter gadget based on [All CPU Meter](https://forum.rainmeter.net/viewtopic.php?f=27&t=18381) by james31231.
+* AQI Meter gadget includes regexp code from [Windows Air Quality](https://www.deviantart.com/xenium-art/art/Windows-Air-Quality-807276898) by [Xenium](https://www.deviantart.com/xenium-art).
 * Calendar gadget is [LuaCalendar 6.0](http://smurfier.github.io/LuaCalendar/) by Smurfier, with [scaling enhancement](https://forum.rainmeter.net/viewtopic.php?f=5&t=38166#p196001) added by [Eclectic-Tech](https://www.deviantart.com/eclectic-tech), with localization and style mods by me.
 * Chronometer and Network Meter gadgets use techniques from the System and Network skins in [JSMeter10](https://github.com/jsmorley/JSMeter10) by JSMorley.
+* [ClipboardPlugin](https://forum.rainmeter.net/viewtopic.php?p=112095#p112095) by [Evgenii Vilkov](https://www.deviantart.com/zzeneg).
+* Clipboard Meter is a collaboration with [Eclectic-Tech](https://www.deviantart.com/eclectic-tech) based on his [Illustro Clipboard+](http://fav.me/daoug6l) skin.
 * Update Checker gadget based on [ModernGadgets](https://github.com/raiguard/ModernGadgets/#readme) Update Checker by raiguard.
 * Weather Meter gadget uses the [Weather.com](https://forum.rainmeter.net/viewtopic.php?f=27&t=34734) JSON V3 include templates by JSMorley.
 * Weather Meter gadget includes translations from [VClouds Weather 2](http://fav.me/d2ylush) by VClouds.
@@ -221,7 +240,7 @@ CPU Meter can use either [HWiNFO 7.02 or later](https://www.hwinfo.com) or [Core
 * Welcome gadget uses the [ConfigActive](https://forum.rainmeter.net/viewtopic.php?f=18&t=28720) plugin by JSMorley.
 * Gadgets includes [ColorPickerPlus](https://github.com/raiguard/ColorPickerPlus/#readme) by raiguard, with modifications by me.
   * ColorPickerPlus uses the [CursorColor](https://github.com/jsmorley/PluginColorCursor/#readme) plugin by JSMorley.
-  * ColorPickerPlus uses the [Mouse](https://github.com/NighthawkSLO/Mouse.dll/#readme) plugin by NighthawkSLO.
+  * ColorPickerPlus uses the [Mouse](https://github.com/jsmorley/PluginMouse) plugin by NighthawkSLO and RicardoTM.
 * Additional code cleanup and tweaks by Milamber33.
 
 ## License
