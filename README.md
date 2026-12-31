@@ -213,6 +213,14 @@ A precision network monitor with all the features of Network Meter, plus:
 
 - CPU Meter can use either [HWiNFO 7.02 or later](https://www.hwinfo.com) or [CoreTemp](https://www.alcpu.com/CoreTemp/) to report temperatures and/or fan speeds.
 
+## Troubleshooting
+
+### HWiNFO values appear 10 times too large
+
+Starting with Gadgets 8.0.0, HWiNFO sensor values are parsed using your Windows regional format. If HWiNFO's numeric separators do not match that format, the decimal separator may be ignored and values will appear 10 times larger than they should be (for example, `50.1 °C` displayed as `501 °C`, or `11.0%` displayed as `110%`).
+
+To correct this, open the HWiNFO **Sensor Settings** dialog, go to the **General** tab, and set the decimal separator and thousands separator to match your Windows regional format (for example, `.` and `,` for English (United States), or `,` and `.` for Turkish or German). Click **OK**, then refresh the Gadgets skin.
+
 ## Attribution
 
 - All CPU Meter gadget based on [All CPU Meter](https://forum.rainmeter.net/viewtopic.php?f=27&t=18381) by james31231.
