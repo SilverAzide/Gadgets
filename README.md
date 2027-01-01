@@ -204,7 +204,7 @@ A precision network monitor with all the features of Network Meter, plus:
 
 ## Requirements
 
-- [Rainmeter 5.0.1.5402 or later](https://www.rainmeter.net).
+- [Rainmeter 5.0.4.5450 or later](https://www.rainmeter.net).
 - [.NET Framework 4.8 or later](https://dotnet.microsoft.com/download/dotnet-framework/net48).
 - GPU Meter, HWiNFO Meter, and UPS Meter require [HWiNFO 7.02 or later](https://www.hwinfo.com).
 
