@@ -215,11 +215,15 @@ A precision network monitor with all the features of Network Meter, plus:
 
 ## Troubleshooting
 
-### HWiNFO values appear 10 times too large
+### ▪️Some Gadgets show no activity or Drives Meter shows 100% busy
 
-Starting with Gadgets 8.0.0, HWiNFO sensor values are parsed using your Windows regional format. If HWiNFO's numeric separators do not match that format, the decimal separator may be ignored and values will appear 10 times larger than they should be (for example, `50.1 °C` displayed as `501 °C`, or `11.0%` displayed as `110%`).
+See the Gadgets Wiki article [HOW TO Fix your Performance Counters database](https://github.com/SilverAzide/Gadgets/wiki/HOW-TO-Fix-your-Performance-Counters-database).
 
-To correct this, open the HWiNFO **Sensor Settings** dialog, go to the **General** tab, and set the decimal separator and thousands separator to match your Windows regional format (for example, `.` and `,` for English (United States), or `,` and `.` for Turkish or German). Click **OK**, then refresh the Gadgets skin.
+### ▪️HWiNFO values appear 10 times too large
+
+Starting with Gadgets 8.0.0, HWiNFO sensor values are parsed using your Windows regional format. If HWiNFO's numeric separators do not match that format, the decimal separator may be ignored and values will appear 10 times larger than they should be (for example, `50.1°C` displayed as `501°C`, or `11.0%` displayed as `110%`).
+
+To correct this, open the HWiNFO **Sensor Settings** dialog, go to the **General** tab, and set the decimal separator and thousands separator to match your Windows regional format (for example, `.` and `,` for English (United States), or `,` and `.` for Turkish or German). Click **OK**. The Gadgets should immediately begin showing proper values; if not, then from the Rainmeter menu, select **Refresh all**.
 
 ## Attribution
 
